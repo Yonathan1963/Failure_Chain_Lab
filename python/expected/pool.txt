@@ -1,0 +1,5 @@
+p95 of the wait for a worker         chat   search   told at once
+one pool                          115.7 s  115.3 s              0
+two pools                           0.0 s  214.4 s              0
+one pool, circuit breaker           3.2 s    0.4 s           2442
+two pools, circuit breaker          0.0 s    0.0 s           2688

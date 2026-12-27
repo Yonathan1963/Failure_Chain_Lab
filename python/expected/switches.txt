@@ -1,0 +1,6 @@
+calls/s   one reset causes   still going after 1 hour   switches down
+    0.3                0.3                   0 of 60               0
+    0.6                0.7                   0 of 60               0
+      1                1.1                   0 of 60               0
+      2                2.2                  53 of 60              40
+      5                5.5                  60 of 60              55
